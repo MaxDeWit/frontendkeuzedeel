@@ -16,17 +16,20 @@
 
       <div class="footer-column">
         <h3>Follow Us</h3>
-        <p>@WutheringWaves</p>
+        <a href="https://wutheringwaves.kurogames.com/" target="_blank" rel="noopener noreferrer">Official Website</a>
+        <a href="https://x.com/Wuthering_Waves" target="_blank" rel="noopener noreferrer">Twitter</a>
+        <a href="https://www.youtube.com/@WutheringWaves" target="_blank" rel="noopener noreferrer">YouTube</a>
       </div>
 
       <div class="footer-column">
         <h3>Contact</h3>
-        <p>hebnoggeenmail@example.com</p>
+        <a href="https://discord.gg/6VYg3JDzEd" target="_blank" rel="noopener noreferrer">Discord</a>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <span>© 2026 Wuthering Waves Fan Site Max</span>
+      <span>© 2026 Wuthering Waves Fan Site Max</span><br />
+      <span>This is an unofficial fan made website.</span>
     </div>
   </footer>
 </template>
@@ -34,8 +37,9 @@
 <style scoped>
 .site-footer {
   font-family: 'Poppins', sans-serif;
-  background-color: #4f4f4f;
+  background: linear-gradient(135deg, #171b32, #29194a);
   color: #f0f0f0;
+  border-top: 2px solid #6c63ff;
   padding: 2rem 2.5rem 1.5rem;
   margin-top: 2rem;
   border-radius: 16px;

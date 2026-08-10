@@ -47,9 +47,9 @@ export default {
   name: "AboutSection",
   computed: {
     Style() {
-      return {
-        backgroundImage: `url(${wuwabg})`,
-      };
+            return {
+                "--bg-image": `url(${wuwabg})`,
+            };
     },
     captionImage() {
       return koptext;
@@ -81,14 +81,29 @@ h2{
     left:50%;
     transform:translateX(-50%);
     min-height:65vh;
-    background-size:cover;
-    background-position:center;
-    background-repeat:no-repeat;
     display:flex;
     justify-content:center;
     align-items:center;
     padding:4rem 2rem;
     overflow:hidden;
+}
+
+.about-wuwa::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image: var(--bg-image);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transform-origin: center;
+    transform: scale(1);
+    transition: transform 0.6s ease;
+    z-index:-2;
+}
+
+.about-wuwa:hover::before{
+    transform: scale(1.06);
 }
 
 .overlay{
@@ -216,7 +231,7 @@ h2{
 
 }
 
-.about-wuwa::before{
+.about-wuwa::after{
     content:"";
     position:absolute;
     inset:0;
@@ -226,6 +241,7 @@ h2{
         rgba(0,0,0,.35)
     );
     pointer-events:none;
+    z-index:-1;
 }
 
 @media(max-width:1024px){
