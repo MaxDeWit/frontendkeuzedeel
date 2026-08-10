@@ -28,9 +28,10 @@ const showLess = () => visibleCount.value = window.innerWidth < 768 ? 3 : 6;
 </script>
 
 <template>
-  <section id="regions" class="section">
+  <section id="regions" class="section" aria-labelledby="regions-title">
     <div class="title">
-      <h2>regions</h2>
+      <h2 id="regions-title">Regions</h2>
+      <p class="section-intro">Discover the iconic regions of Wuthering Waves and the distinct atmosphere that makes each location memorable.</p>
     </div>
     <div class="row row-cols-1 row-cols-lg-3 g-4">
 
@@ -39,7 +40,7 @@ const showLess = () => visibleCount.value = window.innerWidth < 768 ? 3 : 6;
         :key="region.name"
         :name="region.name" 
         :description="region.description"
-        :image="`/src/assets/RegionImages/${region.image}.png`" 
+        :image="`/src/assets/RegionImages/${region.image}.webp`" 
       />
 
     </div>
@@ -79,6 +80,13 @@ p {
   color: #666;
   font-size: 1.1rem;
   line-height: 1.6;
+}
+
+.section-intro {
+  max-width: 720px;
+  margin: 0.5rem auto 1.5rem;
+  text-align: center;
+  color: #555;
 }
 
 @media (max-width: 768px) {

@@ -1,6 +1,7 @@
 <template>
-  <section id="about" class="section">
-    <h2>about</h2>
+  <section id="about" class="section" aria-labelledby="about-title">
+    <h2 id="about-title">About Wuthering Waves</h2>
+    <p class="section-intro">Learn more about the story, setting, and atmosphere that define Wuthering Waves as one of the most talked-about action RPGs.</p>
   </section>
 
   <div class="about-wuwa" :style="Style">
@@ -22,7 +23,7 @@
           <img
             class="caption-image"
             :src="captionImage"
-            alt="Decoration"
+            alt="Wuthering Waves Solaris-3 landscape"
           />
 
           <p class="text">
@@ -40,8 +41,8 @@
 </template>
 
 <script>
-import wuwabg from "../assets/wuwabg.png";
-import koptext from "../assets/Koptext.png";
+import wuwabg from "../assets/wuwabg.webp";
+import koptext from "../assets/Koptext.webp";
 
 export default {
   name: "AboutSection",
@@ -60,8 +61,6 @@ export default {
 
 <style scoped>
 
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&display=swap');
-
 .section{
     padding:3rem 2rem;
     border-bottom:none;
@@ -72,19 +71,31 @@ h2{
     font-weight: 600;
     font-size:2rem;
     color:#333;
-    margin-bottom:1rem;
+    margin-bottom:0.5rem;
+}
+
+.section-intro {
+    max-width: 760px;
+    margin: 0 auto 1.5rem;
+    color: #555;
+    line-height: 1.7;
+    text-align: center;
 }
 
 .about-wuwa{
     position:relative;
-    width:100vw;
-    left:50%;
-    transform:translateX(-50%);
+    left: 50%;
+    right: 50%;
+    width: 100vw;
+    max-width: 100vw;
     min-height:65vh;
     display:flex;
     justify-content:center;
     align-items:center;
     padding:4rem 2rem;
+    box-sizing: border-box;
+    margin-left: -50vw;
+    margin-right: -50vw;
     overflow:hidden;
 }
 

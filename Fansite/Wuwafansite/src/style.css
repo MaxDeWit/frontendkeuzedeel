@@ -4,6 +4,11 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  overflow-x: hidden;
+}
+
 body {
   font-family: system-ui, -apple-system, sans-serif;
   line-height: 1.6;
@@ -119,15 +124,22 @@ code {
 }
 
 #app {
-  width: 1126px;
-  max-width: 100%;
+  width: min(1120px, 100%);
+  max-width: 1120px;
   margin: 0 auto;
+  padding-inline: 16px;
   text-align: center;
   border-inline: 1px solid var(--border);
   min-height: 100svh;
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
+}
+
+main {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
 }
 
 #center {
