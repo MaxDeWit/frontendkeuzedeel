@@ -100,6 +100,12 @@
 
 @media (max-width: 640px) {
   .site-footer {
+    position: relative;
+    left: 50%;
+    width: 100vw;
+    max-width: 100vw;
+    transform: translateX(-50%);
+    border-radius: 0;
     padding: 1.5rem 1.25rem 1rem;
   }
 

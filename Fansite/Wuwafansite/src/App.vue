@@ -138,6 +138,12 @@ main {
     padding: 1rem 0.5rem;
     gap: 1rem;
     position: relative;
+    width: 100vw;
+    max-width: 100vw;
+    left: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    box-sizing: border-box;
   }
 
   .navbar .logo {
