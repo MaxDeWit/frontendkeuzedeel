@@ -1,7 +1,7 @@
 <template>
   <section id="about" class="section" aria-labelledby="about-title">
     <h2 id="about-title">About Wuthering Waves</h2>
-    <p class="section-intro">Learn more about the story, setting, and atmosphere that define Wuthering Waves as one of the most talked-about action RPGs.</p>
+    <!-- <p class="section-intro">Learn more about the story, setting, and atmosphere that define Wuthering Waves as one of the most talked-about action RPGs.</p> -->
   </section>
 
   <div class="about-wuwa" :style="Style">

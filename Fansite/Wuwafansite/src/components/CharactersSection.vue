@@ -32,7 +32,7 @@ const showLess = () => visibleCount.value = window.innerWidth < 768 ? 3 : 6;
   <section id="characters" class="section" aria-labelledby="characters-title">
     <div class="title">
       <h2 id="characters-title">Characters</h2>
-      <p class="section-intro">Browse some of the most memorable Resonators in Wuthering Waves, from powerful combatants to fan favorites.</p>
+      <!-- <p class="section-intro">Browse some of the most memorable Resonators in Wuthering Waves, from powerful combatants to fan favorites.</p> -->
     </div>
     <div class="row row-cols-1 row-cols-lg-3 g-4">
 

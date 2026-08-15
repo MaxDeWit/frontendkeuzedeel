@@ -40,8 +40,8 @@
     </div>
 
     <div class="hero-intro">
-      <h2>Explore Wuthering Waves</h2>
-      <p>Browse a curated collection of Resonators, iconic regions, and key lore details for the hit action RPG.</p>
+      <!-- <h2>Explore Wuthering Waves</h2> -->
+      <!-- <p>Browse a curated collection of Resonators, iconic regions, and key lore details for the hit action RPG.</p> -->
     </div>
   </section>
 </template>
